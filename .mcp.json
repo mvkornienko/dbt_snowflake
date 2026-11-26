@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "dbt MCP server": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": ["dbt-mcp"],
+      "env": {
+        "DBT_PATH": "C:\\Users\\mvkor\\.local\\bin\\dbt.exe",
+		    "DBT_HOST": "https://rp868.us1.dbt.com/",
+		    "DBT_TOKEN": "dbtu_y3FkiJsEUQD8e9I4NB2Ell1yIIWpwIDT3gH_ceSQIz0J-FE-tM",
+		    "DBT_PROD_ENV_ID": "70506183169893",
+		    "DBT_DEV_ENV_ID": "70506183168479",
+		    "DBT_USER_ID": "70506183175414",
+		    "DBT_ACCOUNT_ID": "70506183174834",
+        "DISABLE_DBT_CODEGEN": "False",
+        "DBT_PROJECT_DIR": "D:\\Project\\dbt\\snowflake_dbt\\dbt_snowflake"
+      }
+    }
+  }  
+}
