@@ -1,3 +1,4 @@
+{#
 
 {% set old_relation = adapter.get_relation(
       database = "analytics",
@@ -41,7 +42,6 @@
     ) }}
 
 
-{#
 {{ audit_helper.compare_relation_columns(
     a_relation=old_relation,
     b_relation=dbt_relation

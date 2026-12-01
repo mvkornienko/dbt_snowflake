@@ -1,0 +1,11 @@
+
+dbt_cloud:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      threads: 16
+      database: ANALYTICS
+      warehouse: COMPUTE_WH
+      schema: DBT_MKORNIIENKO
+      role: transformer_role
